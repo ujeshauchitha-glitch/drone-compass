@@ -255,3 +255,14 @@ Purpose: a fair magnetometer baseline that estimates the distortion online, as r
 
 ## A3.5 Stage 4 deliverables (details)
 `REVIEW.md` (the 10 strongest hostile objections with an honest "answered / partly / not answered"), `report.pdf` (5–8 pages: question; what is and is not new; models; validation; results with the pass/fail gate table including S2 FAILED, S2′, S3 FAILED, S3(i)′ post-hoc; negative results; limits; NOT-modelled list; ASSUMED-parameter list), `abstract_draft.md` (≈250–350 words, every number generated from `results/` with a claims check, forbidden words "demonstrated", "validated", "real-time"), `paper_outline.md` (6-page PLANS-style outline). Then the closing summary: gates passed/failed, headline numbers, runtime, surprises, anything that looks wrong, the three weakest points.
+
+---
+
+# AMENDMENT 4 — extension of the calibrated study to smaller radical-pair errors; dated 2026-12-07, committed BEFORE the runs
+
+Context: the abstract accepted for PLANS 2027 states that 0.3° per axis was the smallest radical-pair error simulated and that the size of the benefit at smaller values is unknown. This amendment closes that gap. It changes no threshold, gate, criterion or earlier result; the pre-registered NO and the Amendment 3 results stand as reported.
+
+* **Runs:** the calibrated filters of A3.2 (arms C and D) at σ_rp ∈ {0.1°, 0.03°}, at mid gyro (10 °/h, 0.3 °/√h), for the five settings (σ_mag, dip) ∈ {(0.1 µT, 45°), (0.5, 45°), (2.0, 45°), (0.5, 15°), (0.5, 66°)} and σ_d ∈ {0, 2, 10} µT: 5 × 3 × 2 arms × 2 values = 60 configurations. Same scenario, same common random numbers and same 200 runs as the Amendment 3 grid, so the existing B_cal results are the paired baseline.
+* **Statistic and criterion:** exactly A2.3 (reduction ≥ 20 % at both 60 s and 600 s, paired bootstrap lower bound > 0), computed over the union of the old (σ_rp ≥ 0.3°) and new (σ_rp ≤ 0.1°) values for these 15 settings. Reported: the benefit curve versus σ_rp, whether it saturates, the smallest σ_rp at which each setting meets the criterion, and the photon requirement N_req(σ_rp, ε) from A2.2 for the new values.
+* **No new decision rule.** If benefits are larger at small σ_rp, this is reported as the dependence of the benefit on σ_rp, not as a new "yes". The abstract's statement that 0.3° was the smallest value simulated stays true of the abstract's data and is updated in the manuscript.
+* Runtime estimate: about 13 minutes, 2 workers.
