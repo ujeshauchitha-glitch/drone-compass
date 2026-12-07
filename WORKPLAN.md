@@ -10,7 +10,7 @@ Written 2026-12-07. **Hard deadline: full manuscript uploaded to the ION Abstrac
 ## 1. Science gaps to close before writing (highest value first)
 | # | Gap (from `REVIEW.md` / abstract limits) | Work | Owner | Target |
 |---|---|---|---|---|
-| 1 | Benefit at σ_rp below 0.3°/axis is unknown (the abstract says so) | **Amendment 4**: extend the calibrated study to σ_rp = 0.1° and 0.03° (started 2026-12-07) | Ujesha | 12 Dec |
+| 1 | Benefit at σ_rp below 0.3°/axis is unknown (the abstract says so) | **DONE 2026-12-07 (Amendment 4):** benefit saturates (≈ 50–55 % in the two regimes; base setting stays at 16–19 % at 600 s); see CHANGELOG | Ujesha | done |
 | 2 | Radical-pair error model is isotropic Gaussian; real bound is direction-dependent and has ambiguity outliers (objection 5) | Design + implement a direction-dependent covariance from the Stage 2 Fisher information and an outlier model (≤ 5 % mode switches) in the calibrated filter; re-run the decision subset | Ujesha / Bibhab | 22 Dec |
 | 3 | Scenario too gentle (objection 9) | Add one aggressive trajectory (higher tilt, faster yaw, vibration) as a pre-specified variant; re-run the decision subset | Bibhab | 22 Dec |
 | 4 | Ren et al. optimised-signal comparison is off by ≈ 12× | Check the geometry assumptions (1-D head angle, inclination prior, uniform prior); decide whether to explain or just state | Nilesh | 22 Dec |
