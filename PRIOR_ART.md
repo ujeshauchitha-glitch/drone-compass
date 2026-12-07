@@ -41,8 +41,9 @@ No contents are invented. Anything not opened is listed in `open_questions.md`.
 ### Procopio & Ritz, *J. Chem. Phys.* 152, 065104 (2020), "The reference-probe model for a robust and optimal radical-pair-based magnetic compass sensor" [metadata only; publisher page 403]
 * Reference-probe design (one radical without hyperfine coupling). Contents beyond title/authors **not read**; the trade-off between sensitivity and robustness is cited from the arXiv paper above, not from this one.
 
-### Guo et al., *Sci. Rep.* 7, 5826 (2017) [not found]
-* Searches did not find a radical-pair compass paper matching this citation. **Not cited as evidence.** Possibly a mis-citation (the Kattnig & Hore 2017 *Sci. Rep.* 7:11640 paper on scavenger amplification is the nearest hit). See `open_questions.md`.
+### Guo, Xu, Zou & Shao, *Sci. Rep.* 7, 5826 (2017), "Quantifying Magnetic Sensitivity of Radical Pair Based Compass by Quantum Fisher Information" [abstract-level; DOI 10.1038/s41598-017-06187-y; arXiv:1612.00557]
+* Proposes the quantum Fisher information (QFI) as the sensitivity measure of the radical-pair compass (the maximum information about the field direction extractable from the radical-pair state) and compares it with two behavioural bird experiments. **Correction (2026-12-07):** an earlier version of this file said the paper could not be found; that was a search failure.
+* Relevance: it is a *quantum-state* bound on direction information, whereas this study uses a Poisson photon-counting Cramer-Rao bound for a given readout and then a navigation filter. Full text unread: read it before claiming novelty relative to it.
 
 ### Xu et al., *Nature* 594, 535 (2021), robin CRY4 [metadata + title]
 * In-vitro magnetic sensitivity of European robin CRY4. Biological candidate evidence only; says nothing about device-level heading accuracy. Abstract/full text not read in this study.

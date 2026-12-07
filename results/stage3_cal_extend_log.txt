@@ -1,0 +1,1 @@
+60 configurations; estimated ~14 min with 2 workers
